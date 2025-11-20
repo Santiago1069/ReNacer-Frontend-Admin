@@ -1,0 +1,145 @@
+<div class="flex min-h-screen bg-gray-100">
+
+    <!-- Sidebar fijo -->
+    <app-sidebar [isOpen]="sidebarOpen" (closeSidebar)="toggleSidebar()"></app-sidebar>
+
+
+    <!-- Content -->
+    <div class="flex-1 lg:ml-64 overflow-y-auto min-h-screen">
+
+        <!-- TOPBAR -->
+        <header class="flex items-center justify-between p-4 bg-white shadow lg:hidden">
+            <button class="p-2 rounded-lg border" (click)="toggleSidebar()">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+            <h1 class="font-semibold text-lg">Dashboard</h1>
+        </header>
+
+        <!-- PAGE CONTENT -->
+        <div class="flex-1 p-8 overflow-y-auto">
+
+            <h1 class="text-2xl font-semibold text-gray-800">Dashboard</h1>
+            <p class="text-gray-500 mb-6">Bienvenido al panel de administración de tu fundación</p>
+
+            <!-- Tarjetas -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <div class="bg-white rounded-xl p-6 shadow flex items-center justify-between">
+                    <div>
+                        <p class="text-gray-500">Animales publicados</p>
+                        <h2 class="text-3xl font-semibold">24</h2>
+                    </div>
+                    <div class="bg-blue-100 p-3 rounded-lg">
+                        <lucide-icon [img]="PawPrint" class="h-6"></lucide-icon>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow flex items-center justify-between">
+                    <div>
+                        <p class="text-gray-500">Solicitudes pendientes</p>
+                        <h2 class="text-3xl font-semibold">12</h2>
+                    </div>
+                    <div class="bg-yellow-100 p-3 rounded-lg">
+                        <lucide-icon [img]="FileText" class="h-6"></lucide-icon>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow flex items-center justify-between">
+                    <div>
+                        <p class="text-gray-500">Vistas</p>
+                        <h2 class="text-3xl font-semibold">8</h2>
+                    </div>
+                    <div class="bg-green-100 p-3 rounded-lg">
+                        <lucide-icon [img]="Eye" class="h-6"></lucide-icon>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow flex items-center justify-between">
+                    <div>
+                        <p class="text-gray-500">Adopciones exitosas</p>
+                        <h2 class="text-3xl font-semibold">47</h2>
+                    </div>
+                    <div class="bg-purple-100 p-3 rounded-lg">
+                        <lucide-icon [img]="TrendingUp" class="h-6"></lucide-icon>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Secciones -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
+
+                <!-- Solicitudes recientes -->
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <h2 class="text-lg font-semibold mb-4">Solicitudes recientes</h2>
+
+                    <div class="space-y-5">
+
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <img src="/avatars/user1.jpg" class="w-10 h-10 rounded-full" />
+                                <div>
+                                    <p class="font-medium">María González</p>
+                                    <p class="text-sm text-gray-500">Max • Labrador</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-col items-center text-right gap-1">
+                                <span class="px-3 py-1 text-xs rounded-full bg-gray-100">Pendiente</span>
+                                <p class="text-xs text-gray-400">2025-11-10</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <img src="/avatars/user2.jpg" class="w-10 h-10 rounded-full" />
+                                <div>
+                                    <p class="font-medium">Carlos Rodríguez</p>
+                                    <p class="text-sm text-gray-500">Luna • Gato Persa</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-col items-center text-right gap-1">
+                                <span class="px-3 py-1 text-xs rounded-full bg-black text-white">En revisión</span>
+                                <p class="text-xs text-gray-400">2025-11-09</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Animales recientes -->
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <h2 class="text-lg font-semibold mb-4">Animales publicados recientemente</h2>
+
+                    <div class="space-y-5">
+
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <img src="/animals/dog1.jpg" class="w-12 h-12 rounded-lg" />
+                                <div>
+                                    <p class="font-medium">Max</p>
+                                    <p class="text-sm text-gray-500">Labrador</p>
+                                </div>
+                            </div>
+                            <span class="px-3 py-1 text-xs rounded-full bg-black text-white">Disponible</span>
+                        </div>
+
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <img src="/animals/dog2.jpg" class="w-12 h-12 rounded-lg" />
+                                <div>
+                                    <p class="font-medium">Toby</p>
+                                    <p class="text-sm text-gray-500">Beagle</p>
+                                </div>
+                            </div>
+                            <span class="px-3 py-1 text-xs rounded-full bg-gray-200">En proceso</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

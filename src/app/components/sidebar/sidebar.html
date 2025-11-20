@@ -1,0 +1,63 @@
+<aside class="fixed left-0 top-0 h-screen w-64 bg-white shadow flex flex-col z-50
+         transform transition-transform duration-300
+         lg:translate-x-0
+         overflow-hidden" [class.-translate-x-full]="!isOpen">
+
+    <!-- HEADER — Logo + Nombre + Botón X -->
+    <div class="px-4 py-4 flex items-center justify-between border-b">
+
+        <div class="flex items-center gap-3">
+            <img src="https://thumbs.dreamstime.com/b/mano-humana-y-pezu%C3%B1a-de-perro-amistad-dar-cinco-vestimenta-la-imagen-se-puede-usar-para-tatuar-o-imprimir-en-ropa-244529747.jpg"
+                class="h-10 w-10 rounded-lg" />
+            <div>
+                <h2 class="font-semibold text-gray-800">ReNacer</h2>
+                <p class="text-sm text-gray-500">Aplicación</p>
+            </div>
+        </div>
+
+        <!-- Botón X -->
+        <button (click)="close()" class="lg:hidden p-2 rounded-lg hover:bg-gray-100">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+    </div>
+
+    <!-- Menu -->
+    <nav class="px-4 py-4 space-y-2">
+
+        <!-- Dashboard -->
+        <button
+            class="w-full flex items-center gap-3 px-4 py-3 rounded-lg bg-gray-100 font-medium hover:bg-gray-200 transition">
+            <lucide-icon [img]="LayoutDashboard" class="h-5 w-5"></lucide-icon>
+            <span>Inicio / Dashboard</span>
+        </button>
+
+        <!-- Mis animales -->
+        <button class="w-full flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-100 transition">
+            <lucide-icon [img]="PawPrint" class="h-5 w-5"></lucide-icon>
+            <span>Mis animales</span>
+        </button>
+
+        <!-- Solicitudes de adopción -->
+        <button class="w-full flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-100 transition">
+            <lucide-icon [img]="FileText" class="h-5 w-5"></lucide-icon>
+            <span>Solicitudes</span>
+        </button>
+
+        <!-- Perfil -->
+        <button class="w-full flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-100 transition">
+            <lucide-icon [img]="User" class="h-5 w-5"></lucide-icon>
+            <span>Perfil de la fundación</span>
+        </button>
+    </nav>
+
+    <!-- Bottom fijo -->
+    <div class="px-6 py-4 border-t mt-auto">
+        <p class="text-sm text-gray-500">Fundación Huellitas</p>
+        <a href="#" class="text-blue-600 text-sm">Ver perfil</a>
+    </div>
+
+</aside>
